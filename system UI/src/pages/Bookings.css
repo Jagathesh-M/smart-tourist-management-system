@@ -1,0 +1,86 @@
+/* Page Background */
+.booking-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1fa2ff,#12d8fa,#a6ffcb);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Booking Card */
+.booking-card{
+    background:white;
+    padding:30px;
+    width:420px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* Destination Image */
+.booking-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* Title */
+.booking-card h2{
+    margin:10px 0;
+    color:#333;
+}
+
+/* Location */
+.booking-card p{
+    color:#777;
+    margin-bottom:20px;
+}
+
+/* Form */
+.booking-form{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Input fields */
+.booking-form input{
+    padding:12px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+/* Confirm button */
+.booking-form button{
+    padding:12px;
+    background:#0a8f5b;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.booking-form button:hover{
+    background:#066b43;
+}
+
+/* Back Button */
+.back-btn{
+    margin-top:15px;
+    padding:10px 15px;
+    border:none;
+    background:#444;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.back-btn:hover{
+    background:#222;
+}
